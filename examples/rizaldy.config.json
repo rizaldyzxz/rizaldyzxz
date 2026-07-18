@@ -1,0 +1,83 @@
+{
+  "$schema": "../profile.schema.json",
+  "profile": {
+    "name": "Rizaldy Aulia Rachman",
+    "username": "rizaldyzxz",
+    "headline": "Software Engineering Student & Frontend Dev",
+    "affiliation": "Telkom University Purwokerto",
+    "location": "Purwokerto, Indonesia",
+    "status": "Learning • Building Frontend Development",
+    "about": [
+      "Software Engineering student with a passion for frontend development and modern web technologies.",
+      "Currently focused on building responsive, accessible, and user-friendly web applications while continuously improving my UI/UX and JavaScript skills."
+    ]
+  },
+  "research": {
+    "primary": "Frontend Development",
+    "direction": "Modern Web Applications",
+    "themes": "React / Next.js / UI/UX",
+    "narrative": "Interested in creating responsive, high-performance, and accessible web applications using modern frontend frameworks and best development practices."
+  },
+  "focus": [
+    {
+      "name": "Frontend Development",
+      "description": "Building responsive, interactive, and modern web applications."
+    },
+    {
+      "name": "UI/UX Design",
+      "description": "Creating intuitive, clean, and engaging user experiences."
+    },
+    {
+      "name": "Web Performance",
+      "description": "Optimizing websites for speed, accessibility, SEO, and best practices."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Personal Portfolio",
+      "url": "https://github.com/rizaldyzxz",
+      "homepage": "",
+      "focus": "Portfolio Website",
+      "summary": "A personal portfolio showcasing my projects, skills, and learning journey as a frontend developer.",
+      "heroLabel": "Featured Project"
+    },
+    {
+      "name": "Practice Projects",
+      "url": "https://github.com/rizaldyzxz",
+      "homepage": "",
+      "focus": "Frontend Development",
+      "summary": "A collection of responsive web applications built while learning modern frontend technologies.",
+      "heroLabel": "Learning Journey"
+    }
+  ],
+  "techStack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Git",
+    "GitHub",
+    "Figma",
+    "VS Code"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "value": "rizaldyzxz",
+      "url": "https://github.com/rizaldyzxz",
+      "logo": "github",
+      "color": "0B1220"
+    }
+  ],
+  "activity": {
+    "enabled": true,
+    "limit": 6
+  },
+  "appearance": {
+    "palette": "signal"
+  },
+  "footer": "Passionate about building modern, responsive, and user-friendly web experiences."
+}
