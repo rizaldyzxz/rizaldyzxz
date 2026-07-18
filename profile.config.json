@@ -1,67 +1,73 @@
 {
   "$schema": "./profile.schema.json",
   "profile": {
-    "name": "Your Name",
-    "username": "yourusername",
-    "headline": "AI Engineer & Product Builder",
-    "affiliation": "Your University or Company",
-    "location": "City, Country",
-    "status": "Learning / Building / Shipping",
+    "name": "Rizaldy Aulia Rachman",
+    "username": "rizaldyzxz",
+    "headline": "Software Engineering Student & Frontend Dev",
+    "affiliation": "Telkom University Purwokerto",
+    "location": "Purwokerto, Indonesia",
+    "status": "Learning • Building Frontend Development",
     "about": [
-      "I build practical systems at the intersection of artificial intelligence, software engineering, and products people can trust.",
-      "My work combines technical exploration with a builder mindset: understand the problem, test the system, and share what actually works."
+      "Software Engineering student with a passion for frontend development and modern web technologies.",
+      "Currently focused on building responsive, accessible, and user-friendly web applications while continuously improving my UI/UX and JavaScript skills."
     ]
   },
   "research": {
-    "primary": "AI Agents",
-    "direction": "Reliable autonomous systems",
-    "themes": "Tool use / evaluation / human control",
-    "narrative": "I am interested in systems that can observe state, use tools, evaluate outcomes, and take bounded actions with clear evidence and human oversight."
+    "primary": "Frontend Development",
+    "direction": "Modern Web Applications",
+    "themes": "React / Next.js / UI/UX",
+    "narrative": "Interested in creating responsive, high-performance, and accessible web applications using modern frontend frameworks and best development practices."
   },
   "focus": [
     {
-      "name": "AI Agents",
-      "description": "Autonomous workflows, tool use, evaluation, and reliable agent behavior."
+      "name": "Frontend Development",
+      "description": "Building responsive, interactive, and modern web applications."
     },
     {
-      "name": "Applied AI",
-      "description": "Turning model capabilities into useful and testable software systems."
+      "name": "UI/UX Design",
+      "description": "Creating intuitive, clean, and engaging user experiences."
     },
     {
-      "name": "Developer Tools",
-      "description": "Better workflows for building, testing, and operating modern software."
+      "name": "Web Performance",
+      "description": "Optimizing websites for speed, accessibility, SEO, and best practices."
     }
   ],
   "projects": [
     {
-      "name": "Project One",
-      "url": "https://github.com/yourusername/project-one",
+      "name": "Personal Portfolio",
+      "url": "https://github.com/rizaldyzxz",
       "homepage": "",
-      "focus": "Primary project focus",
-      "summary": "A concise explanation of what the project does and why it matters.",
-      "heroLabel": "Primary build"
+      "focus": "Portfolio Website",
+      "summary": "A personal portfolio showcasing my projects, skills, and learning journey as a frontend developer.",
+      "heroLabel": "Featured Project"
     },
     {
-      "name": "Project Two",
-      "url": "https://github.com/yourusername/project-two",
+      "name": "Practice Projects",
+      "url": "https://github.com/rizaldyzxz",
       "homepage": "",
-      "focus": "Secondary project focus",
-      "summary": "A second project that supports the professional direction of this profile.",
-      "heroLabel": "Active system"
+      "focus": "Frontend Development",
+      "summary": "A collection of responsive web applications built while learning modern frontend technologies.",
+      "heroLabel": "Learning Journey"
     }
   ],
   "techStack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
     "TypeScript",
+    "React",
     "Next.js",
-    "Python",
-    "PostgreSQL",
-    "Playwright"
+    "Tailwind CSS",
+    "Git",
+    "GitHub",
+    "Figma",
+    "VS Code"
   ],
   "links": [
     {
       "label": "GitHub",
-      "value": "yourusername",
-      "url": "https://github.com/yourusername",
+      "value": "rizaldyzxz",
+      "url": "https://github.com/rizaldyzxz",
       "logo": "github",
       "color": "0B1220"
     }
@@ -73,5 +79,5 @@
   "appearance": {
     "palette": "signal"
   },
-  "footer": "Building thoughtful systems and sharing what works."
+  "footer": "Passionate about building modern, responsive, and user-friendly web experiences."
 }
